@@ -18,6 +18,7 @@
     	<meta name="viewport" content="width=device-width, initial-scale=1" />
     	<title>Zan's Manhwa Recomendation Blog | Admin</title>
     	<link rel="icon" href="img/logo.png" />
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css" />
 		<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     	<link
     		rel="stylesheet"
@@ -88,17 +89,17 @@
     	<!-- content end -->
 
 		<!-- footer begin -->
-			<footer class="text-center p-3 bg-info-subtle">
-					<div>
-						<a href="https://www.instagram.com/jaisyllah_zadin_ridlo/" target="_blank"><i class="bi bi-instagram h2 p-2 text-body"></i></a>
-						<a href="https://www.tiktok.com/@jaisyllah.zadin.r" target="_blank"><i class="bi bi-tiktok h2 p-2 text-body"></i></a>
-						<a href="https://x.com/JaaZaaRii" target="_blank"><i class="bi bi-twitter-x h2 p-2 text-body"></i></a>                
-						<a href="#"><i class="bi bi-whatsapp h2 p-2 text-body"></i></a>
-					</div>
-					<div>                
-						Jaisyllah Zadin Ridlo &copy; 2026
-					</div>
-			</footer>
+			<footer class="text-center p-5">
+            <div>
+                <a href="https://www.instagram.com/ventznostore/" target="_blank"><i class="bi bi-instagram h2 p-2 text-body"></i></a>
+                <a href="#"><i class="bi bi-tiktok h2 p-2 text-body"></i></a>
+                <a href="https://x.com/JaaZaaRii" target="_blank"><i class="bi bi-twitter-x h2 p-2 text-body"></i></a>                
+                <a href="#"><i class="bi bi-whatsapp h2 p-2 text-body"></i></a>
+            </div>
+            <div>
+                Ventzno &copy; 2026
+            </div>
+        </footer>
     	<!-- footer end -->
 
     	<script
